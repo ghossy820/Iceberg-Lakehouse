@@ -1,0 +1,19 @@
+# Biến môi trường (Chứa mật khẩu admin/minioadmin123)
+.env
+
+# Môi trường ảo Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dữ liệu DuckDB (Data Mart)
+*.duckdb
+*.duckdb.wal
+
+# dbt artifacts
+dbt_lakehouse/target/
+dbt_lakehouse/dbt_packages/
+dbt_lakehouse/logs/
+
+# Docker volumes (nếu có mount ra thư mục hiện tại)
+data/

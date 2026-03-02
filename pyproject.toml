@@ -1,0 +1,22 @@
+[project]
+name = "iceberg-lakehouse"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "ghossy820",email = "nguyenqoctuan579@gmail.com"}
+]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pyiceberg[nessie,s3fs] (>=0.11.0,<0.12.0)",
+    "pyarrow (>=23.0.1,<24.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "pandas (>=3.0.1,<4.0.0)",
+    "duckdb (>=1.4.4,<2.0.0)",
+    "tabulate (>=0.9.0,<0.10.0)",
+    "dbt-duckdb (>=1.10.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

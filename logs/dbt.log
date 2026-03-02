@@ -1,0 +1,29 @@
+[0m19:31:32.393099 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ce0f085ffd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ce0f085f350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ce0f085f290>]}
+
+
+============================== 19:31:32.420738 | 372e4bc9-561c-4379-a6ae-44a74f8f2ce1 ==============================
+[0m19:31:32.420738 [info ] [MainThread]: Running with dbt=1.11.6
+[0m19:31:32.421211 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'log_format': 'default', 'profiles_dir': '/home/ghossy82011/.dbt', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'fail_fast': 'False', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'invocation_command': 'dbt init dbt_lakehouse', 'debug': 'False', 'partial_parse': 'True', 'quiet': 'False', 'empty': 'None', 'target_path': 'None', 'warn_error': 'None', 'version_check': 'True', 'static_parser': 'True', 'use_colors': 'True', 'write_json': 'True', 'introspect': 'True', 'no_print': 'None'}
+[0m19:31:32.467190 [debug] [MainThread]: Starter project path: /home/ghossy82011/projects/iceberg-lakehouse/.venv/lib/python3.11/site-packages/dbt/include/starter_project
+[0m19:31:32.472467 [info ] [MainThread]: 
+Your new dbt project "dbt_lakehouse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:31:32.472827 [info ] [MainThread]: Setting up your profile.
+[0m19:31:36.640643 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 4.2857766, "process_in_blocks": "167480", "process_kernel_time": 0.357497, "process_mem_max_rss": "134900", "process_out_blocks": "31688", "process_user_time": 2.023202}
+[0m19:31:36.641179 [debug] [MainThread]: Command `dbt init` succeeded at 19:31:36.641039 after 4.29 seconds
+[0m19:31:36.641513 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ce0f067b950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ce0f0ab0110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ce0f4b7a650>]}
+[0m19:31:36.641841 [debug] [MainThread]: Flushing usage events
+[0m19:31:37.766028 [debug] [MainThread]: An error was encountered while trying to flush usage events
